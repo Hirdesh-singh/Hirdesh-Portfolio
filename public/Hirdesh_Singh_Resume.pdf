@@ -1,0 +1,121 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2619 >>
+stream
+BT
+/F2 18 Tf
+1 0 0 1 48 760 Tm
+(HIRDESH SINGH) Tj
+/F1 10 Tf
+1 0 0 1 48 738 Tm
+(Full-Stack & Backend Engineer \(Spring Boot, Flask, React, Computer Vision\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 722 Tm
+(Email: 22hirdesh@gmail.com  |  Phone: +91 9084130259) Tj
+/F1 9.5 Tf
+1 0 0 1 48 708 Tm
+(GitHub: github.com/Hirdesh-singh  |  LinkedIn: linkedin.com/in/hirdesh-singh22) Tj
+/F2 12 Tf
+1 0 0 1 48 686 Tm
+(EDUCATION) Tj
+/F2 10 Tf
+1 0 0 1 48 670 Tm
+(VIT Bhopal University - B.Tech in Computer Science & Engineering \(2023 - 2027\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 656 Tm
+(CGPA: 8.54 / 10  |  Focus: REST API Architecture, Computer Vision, DSA \(250+ LeetCode & GFG\)) Tj
+/F2 12 Tf
+1 0 0 1 48 636 Tm
+(TECHNICAL SKILLS) Tj
+/F1 9.5 Tf
+1 0 0 1 48 620 Tm
+(Languages: Python, Java, JavaScript, SQL) Tj
+/F1 9.5 Tf
+1 0 0 1 48 606 Tm
+(Backend & Frameworks: Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Flask, REST APIs) Tj
+/F1 9.5 Tf
+1 0 0 1 48 592 Tm
+(AI & Computer Vision: YOLOv8, OpenCV, pyttsx3, Generative AI & Prompt Engineering) Tj
+/F1 9.5 Tf
+1 0 0 1 48 578 Tm
+(Frontend: React.js, HTML5, CSS3, Bootstrap, Tailwind CSS) Tj
+/F1 9.5 Tf
+1 0 0 1 48 564 Tm
+(Databases & Tools: MySQL, MongoDB, Git, GitHub, Postman, Linux) Tj
+/F2 12 Tf
+1 0 0 1 48 544 Tm
+(FEATURED PROJECTS) Tj
+/F2 10 Tf
+1 0 0 1 48 528 Tm
+(1. MediCare - Online Disease Prediction & Doctor Appointment System) Tj
+/F1 9.5 Tf
+1 0 0 1 48 514 Tm
+(   React.js, JavaScript, MongoDB, REST APIs | Live: doctor-meds-frontend.onrender.com) Tj
+/F1 9.5 Tf
+1 0 0 1 48 501 Tm
+(   Separated Admin, Doctor, and Patient workflows with automated disease prediction & RBAC.) Tj
+/F2 10 Tf
+1 0 0 1 48 484 Tm
+(2. Smart Navigation System for Visually Impaired) Tj
+/F1 9.5 Tf
+1 0 0 1 48 470 Tm
+(   Python, YOLOv8, OpenCV, Flask, pyttsx3) Tj
+/F1 9.5 Tf
+1 0 0 1 48 457 Tm
+(   Real-time obstacle detection pipeline \(Detection -> Decision Logic -> Voice Alerts\) + Flask UI.) Tj
+/F2 10 Tf
+1 0 0 1 48 440 Tm
+(3. Employee Management System) Tj
+/F1 9.5 Tf
+1 0 0 1 48 426 Tm
+(   Java, Spring Boot, Spring Data JPA, Hibernate, MySQL, Postman) Tj
+/F1 9.5 Tf
+1 0 0 1 48 413 Tm
+(   Layered Controller-Service-Repository REST API with validation, logging & custom exceptions.) Tj
+/F2 12 Tf
+1 0 0 1 48 393 Tm
+(ACHIEVEMENTS & CERTIFICATIONS) Tj
+/F1 9.5 Tf
+1 0 0 1 48 377 Tm
+(- 250+ Algorithmic Problems Solved across LeetCode & GeeksforGeeks) Tj
+/F1 9.5 Tf
+1 0 0 1 48 363 Tm
+(- NSS Mega Volunteer \(10,000 Tree Plantation Drive\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 349 Tm
+(- Google IT Support Professional Certificate \(Google\)) Tj
+/F1 9.5 Tf
+1 0 0 1 48 335 Tm
+(- The Bits and Bytes of Computer Networking \(Coursera\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002922 00000 n 
+0000002992 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3067
+%%EOF
